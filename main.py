@@ -1,3 +1,5 @@
+"""Write the one-line Monday/alarm excuse (kept within 160 characters)."""
+
 import os
 
 LINE = (
